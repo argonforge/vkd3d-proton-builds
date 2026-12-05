@@ -3,7 +3,7 @@ c = 'clang-filtered'
 cpp = 'clang++-filtered'
 ar = 'llvm-ar'
 strip = 'llvm-strip'
-windres = 'llvm-windres'
+windres = ['llvm-windres', '-F', 'pe-i386']
 c_ld = 'lld'
 cpp_ld = 'lld'
 
